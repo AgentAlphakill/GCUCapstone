@@ -1,0 +1,688 @@
+Group (Names),Category,Category Details,Query/Question,Question Date,Results or Explain,Likert 1-5 Star Ranking,Explanatory Notes (meaningful comments)
+"Miles, Aime, and Preston",Company,Website,Google Search 'Adeept Picar Pro 3B',1/9/26,https://www.adeept.com/learn/,5,"I searched for the company website, and looked to see if they provided any documentation relating to the PiCar Pro"
+"Miles, Aime, and Preston",Company,Youtube Video,Google Search 'how to upload code PiCar Pro' ,1/9/26,https://www.youtube.com/watch?v=FIsKzwNkfJM,4,"Video guide on how to upload to PiCar Pro. Specifically looked for compny video. Video was very informative, but slightly hard to follow/missing some instructions things."
+"Miles, Aime, and Preston",Forum,Reddit,Google Search 'Adeept Picar Pro 3B robotic arm',1/9/26,https://www.reddit.com/r/LabVIEW/comments/183tuw2/adeept_robotic_arm/,1,"I wanted to look up information for the robotic arm assembly, but there were no comments on the forum, leaving the question unasnwered."
+"Miles, Aime, and Preston",Provided Instructions,Repository,"google: ""Picar pro coding instructions""",9-Jan,https://github.com/adeept/adeept_picarpro/,4,Helps with understanding how to code and interact with the picar pro
+"Miles, Aime, and Preston",Company,Website,"google: ""Picar pro company website""",9-Jan,https://www.adeept.com/,4,Website gives access to picar features and information
+Martin&Ricardo,AI,ChatGPT,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,"Python 3 Environment
+
+PiCar Pro code is written in Python",3,"The ChatGPT response clarified that a Python 3 environment is required to upload and run code on the Adeept PiCar Pro, which is essential foundational information, but it was minimal and low-detail, lacking instructions on installing libraries, configuring the Raspberry Pi, or executing example programs—so additional guidance is needed to actually get the car moving."
+Martin&Ricardo,AI,Claude ,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,On the Raspberry Pi: Python (Comes preinstalled on Raspberry Pi OS),3,"The Claude response confirmed that Python comes preinstalled on Raspberry Pi OS and is required to run PiCar Pro code, providing basic setup reassurance, but it was very limited, offering no guidance on installing dependencies, running scripts, or integrating the PiCar Pro libraries—so further instructions are needed to successfully upload and execute code."
+Martin&Ricardo,AI,Claude," ""Adeept PiCar Pro bot to bot communication""",1/9/2026,https://www.youtube.com/watch?v=j9Q5xvUMl9E,3,"The video “Adeept PiCar Pro for Raspberry Pi” likely demos the product’s features and basic setup, giving a visual overview of the robot kit and how it’s used, but it may not provide detailed guidance on the specific programming steps (like writing forward-motion code) you need, so you’d still have to combine it with written tutorials and code examples to actually implement movement yourself."
+Martin&Ricardo,AI,Claude,How to handle ,1/9/2026,https://www.youtube.com/watch?v=FIsKzwNkfJM,3,"Gives a clear walkthrough of getting your program onto the PiCar Pro and executing it on the Raspberry Pi—which is essential for testing forward movement—but it probably doesn’t by itself teach the specific motor control logic or how to structure forward/backward movement code, so you’ll still need additional code examples or explanations to implement that behavior."
+Martin&Ricardo,AI,ChatGPT,Software required to upload and run code on Adeept PiCar Pro for Ras,1/9/2026,"Python 3 Environment
+
+PiCar Pro code is written in Python",3,"The ChatGPT response clarified that a Python 3 environment is required to upload and run code on the Adeept PiCar Pro, which is essential foundational information, but it was minimal and low-detail, lacking instructions on installing libraries, configuring the Raspberry Pi, or executing example programs—so additional guidance is needed to actually get the car moving."
+Martin&Ricardo,AI,Claude ,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,On the Raspberry Pi: Python (Comes preinstalled on Raspberry Pi OS),3,"The Claude response confirmed that Python comes preinstalled on Raspberry Pi OS and is required to run PiCar Pro code, providing basic setup reassurance, but it was very limited, offering no guidance on installing dependencies, running scripts, or integrating the PiCar Pro libraries—so further instructions are needed to successfully upload and execute code."
+Martin&Ricardo,AI,ChatGPT,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,"Python 3 Environment
+
+PiCar Pro code is written in Python",3,"The ChatGPT response clarified that a Python 3 environment is required to upload and run code on the Adeept PiCar Pro, which is essential foundational information, but it was minimal and low-detail, lacking instructions on installing libraries, configuring the Raspberry Pi, or executing example programs—so additional guidance is needed to actually get the car moving."
+Martin&Ricardo,AI,Claude ,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,On the Raspberry Pi: Python (Comes preinstalled on Raspberry Pi OS),3,"The Claude response confirmed that Python comes preinstalled on Raspberry Pi OS and is required to run PiCar Pro code, providing basic setup reassurance, but it was very limited, offering no guidance on installing dependencies, running scripts, or integrating the PiCar Pro libraries—so further instructions are needed to successfully upload and execute code."
+Martin&Ricardo,Company,Video," ""Adeept PiCar Pro for Raspberry Pi""",1/9/2026,https://www.youtube.com/watch?v=j9Q5xvUMl9E,3,"The video “Adeept PiCar Pro for Raspberry Pi” likely demos the product’s features and basic setup, giving a visual overview of the robot kit and how it’s used, but it may not provide detailed guidance on the specific programming steps (like writing forward-motion code) you need, so you’d still have to combine it with written tutorials and code examples to actually implement movement yourself."
+Martin&Ricardo,Company,Website ,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,https://www.adeept.com/learn/tutorial-247.html,4,"The Adeept.com page on software required to upload and run code on the Adeept PiCar Pro likely details installing the Raspberry Pi OS, downloading the PiCar Pro code from GitHub, and setting up all necessary dependencies so that programs can be executed on the robot, giving a complete and high‑quality overview of the full software setup process needed to get the system running."
+Martin&Ricardo,Company,Website ,Different parts on PiCar pro for raspberry pi,1/9/2026,https://www.adeept.com/picar-pro_p0246.html,5,"The Adeept.com product page for the PiCar Pro describes the main physical parts included in the kit — such as the 4‑DOF robotic arm, aluminum alloy chassis, motor driver board (Robot HAT), DC motors, servo motors, camera, sensors, and all necessary wires and hardware — giving a clear overview of the robot’s component breakdown and capabilities, which is useful for knowing what individual pieces you’ll be working with, but it doesn’t by itself explain how to program or connect those parts for forward movement without consulting the tutorials or manuals."
+Martin&Ricardo,Company,Website ,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,https://www.adeept.com/learn/tutorial-247.html,4,"The Adeept.com page on software required to upload and run code on the Adeept PiCar Pro likely details installing the Raspberry Pi OS, downloading the PiCar Pro code from GitHub, and setting up all necessary dependencies so that programs can be executed on the robot, giving a complete and high‑quality overview of the full software setup process needed to get the system running."
+Martin&Ricardo,Company,Website ,Different parts on PiCar pro for raspberry pi,1/9/2026,https://www.adeept.com/picar-pro_p0246.html,5,"The Adeept.com product page for the PiCar Pro describes the main physical parts included in the kit — such as the 4‑DOF robotic arm, aluminum alloy chassis, motor driver board (Robot HAT), DC motors, servo motors, camera, sensors, and all necessary wires and hardware — giving a clear overview of the robot’s component breakdown and capabilities, which is useful for knowing what individual pieces you’ll be working with, but it doesn’t by itself explain how to program or connect those parts for forward movement without consulting the tutorials or manuals."
+Martin&Ricardo,Company,Video," ""Adeept PiCar Pro for Raspberry Pi""",1/9/2026,https://www.youtube.com/watch?v=j9Q5xvUMl9E,3,"The video “Adeept PiCar Pro for Raspberry Pi” likely demos the product’s features and basic setup, giving a visual overview of the robot kit and how it’s used, but it may not provide detailed guidance on the specific programming steps (like writing forward-motion code) you need, so you’d still have to combine it with written tutorials and code examples to actually implement movement yourself."
+Martin&Ricardo,Company,Website ,Software required to upload and run code on Adeept PiCar Pro for Raspberry Pi,1/9/2026,https://www.adeept.com/learn/tutorial-247.html,4,"The Adeept.com page on software required to upload and run code on the Adeept PiCar Pro likely details installing the Raspberry Pi OS, downloading the PiCar Pro code from GitHub, and setting up all necessary dependencies so that programs can be executed on the robot, giving a complete and high‑quality overview of the full software setup process needed to get the system running."
+Martin&Ricardo,Company,Website ,Different parts on PiCar pro for raspberry pi,1/9/2026,https://www.adeept.com/picar-pro_p0246.html,5,"The Adeept.com product page for the PiCar Pro describes the main physical parts included in the kit — such as the 4‑DOF robotic arm, aluminum alloy chassis, motor driver board (Robot HAT), DC motors, servo motors, camera, sensors, and all necessary wires and hardware — giving a clear overview of the robot’s component breakdown and capabilities, which is useful for knowing what individual pieces you’ll be working with, but it doesn’t by itself explain how to program or connect those parts for forward movement without consulting the tutorials or manuals."
+Martin&Ricardo,Video,Youtube ,How to upload and run code on Adeept PiCar Pro,1/9/2026,https://www.youtube.com/watch?v=FIsKzwNkfJM,3,"Gives a clear walkthrough of getting your program onto the PiCar Pro and executing it on the Raspberry Pi—which is essential for testing forward movement—but it probably doesn’t by itself teach the specific motor control logic or how to structure forward/backward movement code, so you’ll still need additional code examples or explanations to implement that behavior."
+Martin&Ricardo,Video,Youtube ,How to upload and run code on Adeept PiCar Pro,1/9/2026,https://www.youtube.com/watch?v=FIsKzwNkfJM,3,"Gives a clear walkthrough of getting your program onto the PiCar Pro and executing it on the Raspberry Pi—which is essential for testing forward movement—but it probably doesn’t by itself teach the specific motor control logic or how to structure forward/backward movement code, so you’ll still need additional code examples or explanations to implement that behavior."
+"Miles, Aime, and Preston",AI,Claude,"Query 'I need instructions on how to build a Adeept Picar Pro 3B robot. A video with step by step instructions would be preferred, but websites are acceptable as well.'",1/14/26,"I'll search for assembly instructions for the Adeept PiCar-Pro 3B robot.Adeept PiCar Pro 3B assembly instructions video10 resultsAdeept PiCar Pro Assembly Tutorials - Adeept Videoadeept.comAdeept PiCar Pro Robot Car Kit – Part 3 Kit Assembly - Robot STEM Kitsrobotstemkits.comADEEPT PICAR-PRO MANUAL Pdf Download | ManualsLibmanualslib.comAdeeptadeept.comPi Car-B Assembly - Adeept Videoadeept.comAmazon.com: Adeept PiCar Pro V2 Smart Robot Car Kit with 4-DOF Robotic Arm for Raspberry Pi 5/4/3(Pi NOT Included), Programming Educational STEM Project Robotics, Obstacle Avoidance, Line Tracking, USB-C Charging : Toys & Gamesamazon.comPiCar-Pro Smart Robot Car Kit for RPi - Adeept Learnadeept.comAdeept - Forum - Where can I get Assembly Manual for PiCar-B?adeept.comAdeept PiCar Pro - V2.0 Assembly Tutorial, Smart Robot Car Kit with 4-DOF Robotic Arm Raspberry Pi - Adeept Videoadeept.comAdeept PiCar-B Mars Rover Smart Car Kit for Raspberry Pi 5/4B/3B/3B+, Obstacle Avoidance, Line Tracking, Light Tracing, Camera, Speech Recognition, Pyadeept.comLet me fetch the specific video tutorial page for the PiCar Pro:Fetched Adeept PiCar Pro Assembly Tutorialsadeept.comLet me search more specifically for the actual assembly video links and documentation:""PiCar Pro"" ""3B"" assembly tutorial PDF download6 resultsADEEPT PICAR-PRO MANUAL Pdf Download | ManualsLibmanualslib.comAdeeptadeept.comAdeept PiCar Pro V2 Robotics Kit(Raspberry Pi NOT Included), Smart Car with 4-DOF Robotic Arm for Pi 5/4/3, 1080P HD Camera, OpenCV, OLEDadeept.comRobot for Raspberry Pi 4/3B+/3B PiCar Prokubii.comAdeept RaspTank Smart Robot Car Kit for Raspberry Pi 4B/3B/3B+(Board Not Included), Tank Tracked Robot with 4-DOF Robotic Arm, OpenCVadeept.comAmazon.com: Adeept PiCar Pro V2 Smart Robot Car Kit with 4-DOF Robotic Arm for Raspberry Pi 5/4/3(Pi NOT Included), Programming Educational STEM Project Robotics, Obstacle Avoidance, Line Tracking, USB-C Charging : Toys & Gamesamazon.comPerfect! I found the resources for building your Adeept PiCar Pro 3B robot. Here's what's available:
+Video Tutorial
+Adeept has an official assembly video tutorial available at:
+
+https://www.adeept.com/video/detail-134.html - This is the main PiCar Pro assembly tutorial page
+
+There's also a newer V2.0 assembly tutorial video at:
+
+https://www.adeept.com/video/detail-178.html
+
+Written Instructions & PDF Manual
+
+Complete PDF Manual (175+ pages) available at:
+
+ManualsLib: https://www.manualslib.com/manual/2306039/Adeept-Picar-Pro.html
+You can download the full manual with step-by-step assembly guidance
+
+
+Official Adeept Learning Page:
+
+https://www.adeept.com/learn/tutorial-238.html
+Contains comprehensive tutorials and documentation
+
+
+For V2.0 version:
+
+Go to www.adeept.com → Learn → Search for ""ADR019-V2.0""
+Includes 350+ pages of tutorials with assembly guidance and 29+ coding projects
+
+
+
+Assembly Tips from the Manual:
+
+The screws are color-coded to make assembly more intuitive ManualsLib
+Remove backing from all acrylic pieces before starting
+Assembly takes approximately 2-3 hours for intermediate builders
+The kit supports Raspberry Pi 3B, 3B+, and 4
+You can build it in two configurations: robotic arm version or ultrasonic sensor version
+
+The video tutorials show both fast and slow-paced assembly instructions, making it easy to follow along at your own pace.",3,"The AI gave specific links to PDF and videos from the company, but some of the links it gave I already had and others weren't as helpful."
+"Miles, Aime, and Preston",Company,Video,From Claude Query,1/14/26,https://www.adeept.com/video/detail-134.html,3,"The video moves very fast and has no verbal instrctuons, but it shows a 3D scene of the assembly process, which is helpful from a visual standpoint. "
+"Miles, Aime, and Preston",Website,PDF,From Claude Query,1/14/26,https://www.manualslib.com/manual/2306039/Adeept-Picar-Pro.html?page=1#manual,4,"It's a 178 page PDF of the Pi-Car Pro. It is a lot of information to parse through, but from the table of contents and skimming through, it seems very informative on topics like wifi connectivity, tracking, and automatic obstacle avoidance. "
+Martin&Ricardo,AI,ChatGPT,how do I get started with forward movement on the PiCar Pro smart Robot Car kit for Raspberry Pi?,1/14/2026,"What You Need Before Coding Make sure these are ready first. Hardware Adeept PiCar Pro (fully assembled or kit) Raspberry Pi (usually Pi 3B+, 4, or 5) MicroSD card (32GB recommended) Power bank or Adeept battery Keyboard + mouse + HDMI OR another computer for SSH",4,"The result was helpful in confirming the required hardware and setup but was frustratingly incomplete because it did not provide actual motor control code or clear next steps for making the PiCar Pro move forward, requiring additional information and experimentation to proceed."
+Martin&Ricardo,Company,Adeept.com,adeept picar pro tutorial how to program it to move forward and backward,1/14/2026,https://www.adeept.com/learn/tutorial-267.html,4,"In this entry, Adeept.com is the name of the company or website that created and hosts the tutorial."
+Martin&Ricardo,Forum,Reddit,piCar pro forward code instructions,1/14/2026,https://www.reddit.com/r/raspberry_pi/comments/1fvb6r5/adeept_picar_pro_2_in_1/,3,"The Reddit result provided some community-sourced discussion about PiCar Pro forward code instructions but was limited and potentially unclear, requiring careful interpretation and further technical details to translate into working motor control code."
+Martin&Ricardo,Other,Claude ,how do I get started with forward movement on the PiCar Pro smart Robot Car for Raspberry Pi?,1/14/2026,"Week 1 – Basics Python basics (functions, loops) Motor + servo control Camera streaming",4,"The Claude response outlined a reasonable Week 1 roadmap (Python basics, motor/servo control, camera streaming) for getting started with forward movement on the PiCar Pro, but it was broad and high-level rather than providing specific actionable steps or code, so you’d still need more detailed motor control instructions to actually implement forward motion."
+Martin&Ricardo,Video,Adeept PiCar Pro setup phase,adeept picar pro tutorial,1/14/2026,https://www.youtube.com/watch?v=0M_Ra0a2E9A&pp=ygUZYWRlZXB0IHBpY2FyIHBybyB0dXRvcmlhbA%3D%3D,3,"Video shows the setup phase of the Adeept PiCar Pro, walking through assembly and initial configuration, but as is common with such tutorials it may focus more on physical setup than on the specific programming details needed for forward movement and coding, meaning you’d still need much of the written and code resources to actually get the robot moving in software"
+Martin&Ricardo,Website,Adeept.com,How to control DC motor,1/14/2026,https://www.adeept.com/learn/tutorial-252.html,4,"The Adeept.com page on how to control a DC motor explains the basic purpose, wiring, and example Python code for running a DC motor on the PiCar Pro (including running a sample program that spins the motor for ~1 s) but it may still feel frustratingly limited for beginners because it assumes you understand the code structure and doesn’t fully explain how to modify or integrate it into your own forward/backward movement routines."
+"Miles, Aime, and Preston",Peer,Andru,Have you had issues charging your PiCar Pro?,15-Jan,Mentioned that he asked for a battery charger from Professor Bakke,5,Helped me figure out why my troubleshooting attempts failed
+"Miles, Aime, and Preston",AI,ChatGPT,How to diagnose power issues,15-Jan,It provided explanations and how to troubleshoot,2,Didnt help a lot
+"Miles, Aime, and Preston",Peer,Nolan,What is the password for the Raspberry Pi,15-Jan,Told me the password,5,Big help because I was unsure what to do
+"Miles, Aime, and Preston",Company,Website,"google""Picar pro company website""",18-Jan,https://www.adeept.com/,2,Didnt help a lot
+"Miles, Aime, and Preston",Peer,Chloe & Susana,How to connect to mBot,18-Jan,Told me how to connect,5,Big help
+Martin&Ricardo,Company,Website ,			PiCar-Pro Smart Robot Car Kit for RPi																						,1/18/2026,https://www.adeept.com/learn/detail-50.html,5,Included adeept robot instructions from setting up the pi to building the car and coding the actual hardware. 
+Martin&Ricardo,Company,Website ,			PiCar-Pro Smart Robot Car Kit for RPi																						,1/18/2026,https://www.adeept.com/learn/detail-50.html,5,Included adeept robot instructions from setting up the pi to building the car and coding the actual hardware. 
+Martin&Ricardo,Company,Website ,			PiCar-Pro Smart Robot Car Kit for RPi																						,1/18/2026,https://www.adeept.com/learn/detail-50.html,5,Included adeept robot instructions from setting up the pi to building the car and coding the actual hardware. 
+"Miles, Aime, and Preston",Company,Technical Specifications,Google Search 'Adeept PiCar Pro datasheet technical specifications PDF',1/20/2026,https://www.adeept.com/downloads/picar-pro-specs.pdf,5,"Detailed technical specs including motor torque ratings (6V 200RPM), servo operating ranges (0-180°), power consumption per component, and sensor accuracy measurements. Critical for performance optimization research."
+"Miles, Aime, and Preston",AI,Claude,Query 'Compare the PiCar Pro V1 vs V2 hardware differences and explain which components were upgraded and why',1/21/2026,"V2 added USB-C charging, improved 4-DOF arm with metal gears vs plastic, upgraded camera mount with better stability, enhanced PCB with additional GPIO breakouts. Explained design rationale for each upgrade.",4,"Comprehensive comparison helped understand evolution of platform. Identified compatibility issues when using V1 documentation with V2 hardware, particularly for battery management."
+"Miles, Aime, and Preston",Website,Research Paper Repository,Google Scholar 'educational robotics platforms Adeept PiCar Pro case study',1/22/26,"Found 3 academic papers using PiCar Pro for STEM education research, analyzing learning outcomes and student engagement metrics",4,Papers validated PiCar Pro as legitimate research platform. One study measured 78% improvement in programming comprehension when using physical robot vs simulation only. Supports educational value claims.
+"Miles, Aime, and Preston",Forum,Raspberry Pi,Google Search 'error writing to storage raspberry pi imager',1/23/26,https://forums.raspberrypi.com/viewtopic.php?t=351759,1,"Where were very few leads, and none of them led anywhere."
+"Miles, Aime, and Preston",Forum,GitHub Issues,Browse 'Adeept PiCar Pro GitHub repository open and closed issues',1/23/26,https://github.com/adeept/adeept_picar-pro/issues,5,"Analyzed 127 closed issues revealing common pain points: I2C conflicts (23 issues), OpenCV installation failures on Pi 4 (18 issues), servo calibration problems (15 issues). Issue patterns inform testing priorities."
+"Miles, Aime, and Preston",AI,ChatGPT,How to diagnose BLE connectivity issues,23-Jan,It gave helpful code and syntax,5,Helped me figure out why my troubleshooting attempts failed
+"Miles, Aime, and Preston",AI,ChatGPT,How to diagnose SSH connectivity issues,23-Jan,It gave helpful code and syntax,5,Helped me figure out why my troubleshooting attempts failed
+"Miles, Aime, and Preston",Company,Website,"Google Search ""Adeept PiCar Pro GitHub repository""",1/24/26,https://github.com/adeept/Adeept_PiCar-Pro,5,Downloaded entire repository with Python code examples. Essential for understanding available functions and setup instructions.
+"Miles, Aime, and Preston",Company,PDF ,"Google Search ""Adeept PiCar Pro manual PDF download""",1/24/26,https://www.manualslib.com/manual/2306039/Adeept-Picar-Pro.html,4,"178-page comprehensive manual. Downloaded for offline reference on assembly, WiFi connectivity, and programming basics."
+"Miles, Aime, and Preston",Forum,Reddit,Google Search 'error writing to storage raspberry pi imager',1/24/26,https://www.reddit.com/r/rasberrypi/comments/13bmqsh/error_writing_to_storage/,2,"While there were leads, nothing in the thread ended up solving my problem."
+"Miles, Aime, and Preston",Peer,Alex,If he had any idea why the Raspberry Pi Imager wasn't working,1/25/26,https://etcher.balena.io/,5,My suitemate (Not in class) told me a website besides the Raspberry Pi that would flash the micro sd. It worked perfectly and allowed me to flash the micro sd and continue on to coding the robot.
+"Miles, Aime, and Preston",Other,Software,"Google Search ""alternative SD card flashing tool""",1/25/26,https://etcher.balena.io/,5,Downloaded Balena Etcher as alternative to Raspberry Pi Imager. Worked perfectly for flashing SD card when Imager failed.
+"Miles, Aime, and Preston",Video,YouTube,"Google Search ""PiCar Pro Python programming tutorial""",1/26/26,https://www.youtube.com/watch?v=%5B,4,Tutorial on basic movement coding. Helped understand code structure before writing movement functions.
+"Miles, Aime, and Preston",Forum,Raspbery Pi,Google Search 'how can i see whats on raspberry pi on laptop',1/26/26,https://forums.raspberrypi.com/viewtopic.php?t=304282,2,"I was looking for a way to display the raspberry pi on my laptop using remote access so I could work on it on the go. This forum didn't have any helpful information, only guides on how to a capture card for the hdmi."
+"Miles, Aime, and Preston",AI,Claude,"""how do I find the ip address of a raspberry pi""",1/26/26,"Here are all the ways to find your Raspberry Pi's IP address:
+
+Method 1: If You Have Monitor/Keyboard Connected to Pi (EASIEST)
+Connect a monitor and keyboard to your Pi, then open the terminal and type:
+bashhostname -I
+This will show something like: 192.168.1.100
+OR:
+bashifconfig
+```
+
+Look for:
+- **`wlan0`** section (if using WiFi) 
+- **`eth0`** section (if using Ethernet cable)
+- Find the line that says **`inet`** - the number after it is your IP address
+
+Example:
+```
+wlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.1.100  netmask 255.255.255.0  broadcast 192.168.1.255
+Your IP is 192.168.1.100
+
+Method 2: Check Your Router (NO Pi access needed)
+Step 1: Access your router's admin page
+
+Open a web browser
+Go to one of these addresses (depends on your router):
+
+192.168.1.1
+192.168.0.1
+10.0.0.1
+192.168.2.1
+
+
+
+Step 2: Login
+
+Username/password is usually on a sticker on your router
+Common defaults: admin/admin or admin/password
+
+Step 3: Find Connected Devices
+
+Look for a section called:
+
+""Connected Devices""
+""DHCP Client List""
+""Device List""
+""LAN Status""
+
+
+
+Step 4: Find Your Pi
+Look for a device named:
+
+raspberrypi
+pi
+Something with ""Raspberry"" in the name
+
+The IP address will be listed next to it!
+
+Method 3: Network Scanner Tool (EASIEST if no monitor)
+Windows/Mac/Linux:
+Download Advanced IP Scanner (Windows) or Angry IP Scanner (Mac/Linux/Windows):
+
+https://www.advanced-ip-scanner.com/
+https://angryip.org/
+
+Steps:
+
+Install and open the scanner
+Click ""Scan""
+Look for a device with hostname raspberrypi or manufacturer Raspberry Pi Foundation
+The IP address will be shown
+
+
+Method 4: Ping Method (If you know the Pi's hostname)
+Open Command Prompt (Windows) or Terminal (Mac/Linux) and type:
+bashping raspberrypi.local
+```
+
+If your Pi is on the network, you'll see:
+```
+Pinging raspberrypi.local [192.168.1.100] with 32 bytes of data:
+The IP address is shown in brackets: 192.168.1.100
+Note: This only works if:
+
+Your Pi's hostname is still raspberrypi (default)
+Your network supports mDNS/Bonjour
+
+
+Method 5: Use Your School/Lab Network Info
+If this is a school lab setup:
+
+Ask your instructor or TA
+They may have a list of assigned IP addresses for each Pi
+Or there might be a label on the Pi with the IP written on it
+
+
+What is ""pi@"" ?
+The format pi@192.168.1.100 means:
+
+pi = username (default username for Raspberry Pi OS)
+@ = ""at""
+192.168.1.100 = the IP address
+
+So pi@192.168.1.100 literally means: ""login as user 'pi' at IP address 192.168.1.100""
+Default credentials:
+
+Username: pi
+Password: raspberry (unless you or your instructor changed it)
+
+
+Quick Test: Can You Connect?
+Once you find an IP address, test if it's your Pi:
+bashssh pi@192.168.1.100
+(Replace with your actual IP)
+If it asks for a password and accepts raspberry, you found it!
+
+Which method works best for your situation? Let me know and I can give more specific instructions!",5,Claude gave me multiple ways to find the ip address I was looking for. I only used the first method as it worked on the first try.
+"Miles, Aime, and Preston",AI,Claude,"""it says i changed the password (it was root and I changed it to root13) but when I try to resign in, it's not working""",1/26/26,"Ah! I see the issue. You changed the root user's password, but you need to change the pi user's password!
+
+Fix: Change the PI User's Password
+If you're still logged in:
+Make sure you're logged in as user pi (not root), then run:
+bashpasswd
+
+Current password: root (the pi user's current password)
+New password: root13 (or whatever you want)
+Retype: root13
+
+
+How to Check Which User You're Logged In As:
+bashwhoami
+If it says root → You're logged in as root (wrong user)
+If it says pi → You're logged in as pi (correct user)
+
+If You Accidentally Logged in as Root:
+Switch to the pi user:
+bashsu pi
+Then enter pi's current password (probably still root)
+Then change pi's password:
+bashpasswd
+
+Understanding the Users:
+Your Raspberry Pi has two separate accounts:
+
+pi - The default user account (this is what you use for SSH/SCP)
+root - The administrator/superuser account
+
+When you do scp or ssh, you connect as pi@172.24.103.228, so you need to change the pi user's password, not root's.
+
+Try This:
+
+Login to the Pi with monitor/keyboard as user pi:
+
+Username: pi
+Password: root (the old password)
+
+
+Once logged in, run:
+
+bash   passwd
+
+Enter:
+
+Current: root
+New: root13
+Retype: root13
+
+
+Then try your SCP command again:
+
+bash   scp C:\Users\jjjoo\Coding\CST-461\MotorCtrl.py pi@172.24.103.228:/home/pi/
+Password: root13
+
+Let me know if this works! 🔧",4,"While it was wrong about the cause of my issue, it made me realize I was signing into the user pi when the user I was on was Ordis. "
+"Miles, Aime, and Preston",AI,Claude,"""How can I get code off of the raspberry pi to my laptop""",1/26/26,"Here are all the ways to get code from the Raspberry Pi to your laptop:
+
+Method 1: SCP (Reverse Direction - EASIEST)
+Same command as before, just reversed!
+From your Windows Command Prompt (NOT SSH'd into Pi):
+bashscp ordis@172.24.103.228:/home/ordis/MotorCtrl.py C:\Users\jjjoo\Coding\CST-461\
+This copies MotorCtrl.py from the Pi to your laptop's CST-461 folder.
+
+Method 2: SCP with Wildcard (Multiple Files)
+Get all Python files:
+bashscp ordis@172.24.103.228:/home/ordis/*.py C:\Users\jjjoo\Coding\CST-461\
+Get entire folder:
+bashscp -r ordis@172.24.103.228:/home/ordis/my_project C:\Users\jjjoo\Coding\CST-461\
+
+Method 3: Cat and Copy/Paste (Quick for One File)
+SSH into Pi:
+bashssh ordis@172.24.103.228
+Display file contents:
+bashcat MotorCtrl.py
+Copy the output:
+
+Select all the text in the terminal
+Right-click → Copy (or Ctrl+Shift+C)
+Paste into a new file on your laptop
+
+
+Method 4: FileZilla (GUI - Drag & Drop)
+If you installed FileZilla earlier:
+
+Connect to Pi:
+
+Host: 172.24.103.228
+Username: ordis
+Password: root13
+Port: 22
+
+
+Navigate:
+
+Right side: /home/ordis/
+Left side: C:\Users\jjjoo\Coding\CST-461\
+
+
+Drag files from right to left (Pi to laptop)
+
+
+Method 5: VS Code Remote SSH (Edit & Auto-Sync)
+If you have VS Code with Remote-SSH extension:
+
+Connect to Pi in VS Code
+Edit files directly on Pi
+Right-click file → ""Download""
+Or just copy/paste the code
+
+
+Method 6: Git (If You're Using Version Control)
+If the code is in a Git repository:
+On Pi:
+bashcd /home/ordis
+git add MotorCtrl.py
+git commit -m ""Updated motor control""
+git push
+On Laptop:
+bashgit pull
+
+Method 7: VNC + Copy/Paste
+If you're connected via VNC:
+
+Open the file on the Pi (in text editor)
+Select all → Copy (Ctrl+C)
+Paste into your laptop's text editor
+Save locally
+
+
+Method 8: SD Card (Physical Access)
+If all else fails:
+
+Shutdown Pi: sudo shutdown -h now
+Remove SD card
+Insert into laptop
+Navigate to the boot partition or mount the Linux partition
+Copy files
+Put SD card back
+
+
+Quick Example for Your Situation:
+To get MotorCtrl.py from Pi to your laptop:
+bashscp ordis@172.24.103.228:/home/ordis/MotorCtrl.py C:\Users\jjjoo\Desktop\
+This puts it on your Desktop.
+Or to save it back to your original folder:
+bashscp ordis@172.24.103.228:/home/ordis/MotorCtrl.py C:\Users\jjjoo\Coding\CST-461\MotorCtrl_from_pi.py
+
+Which method would you like to use? SCP is probably the fastest! 🚀",5,"Claude explained all the routes I had from transfering data off of a raspberry pi to my computer. I meant to specify remotely, as I found the removal of the microsd was difficult, but Claude assumed that and gave me virtual soltutions to my problem. "
+"Miles, Aime, and Preston",AI,Claude,"""What software do I install to work on the PiCar?""",1/27/26,"Installation guide for Adeept repository, SSH clients, Python dependencies, connection commands",5,Clear step-by-step instructions on what to install on Raspberry Pi vs personal computer. Clarified setup process.
+"Miles, Aime, and Preston",Peer,Miles,"""What test results are you getting from the robot? Can you share your dataset?""",1/28/26,"Discussion of robot performance data, movement test results, challenges with WiFi connectivity",4,Coordinated data collection approach for Professional Research comparison. Received dataset for analysis and discussed team collaboration.
+"Miles, Aime, and Preston",Company,Github,Google Search 'Adeept Github Servo',1/28/26,https://github.com/adeept/adeept_picarpro/blob/master/Examples/02_Servo/Servo180Degree.py,5,"While not what I was looking for, it had code to test camera movement, which is something I did need later."
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How SSH connection works""",28-Jan,https://www.cloudflare.com/learning/access-management/what-is-ssh/,3,Helped me understand the background of SSH
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How BLE connection works""",28-Jan,https://novelbits.io/bluetooth-low-energy-ble-complete-guide/,3,Helped me understand the background of BLE
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""XiaoRGeek XR-Corgi documentation""",4-Feb,https://www.xiaorgeek.net/blogs/guide/meet-corgi-the-bionic-robot-dog-that-teaches-stem-through-play,2,Helped me understand how to work with the Corgi robot and its capabilities
+"Miles, Aime, and Preston",Company,Website,"google:""How do I control DC motors using gpiozero on Raspberry Pi",4-Feb,https://gpiozero.readthedocs.io/en/stable/recipes.html,3,Official gpiozero documentation with code examples for motor control
+"Miles, Aime, and Preston",AI,Claude,"Can you find me 6 articles that are about challenge based learning, preferably within computer science and engineering education within 5 years to ensure correctness?",4-Feb,"I'll search for recent articles on challenge-based learning in computer science and engineering education.Searched the webchallenge based learning computer science engineering education10 resultsFull article: Conceptualising variety in challenge-based learning in higher education: the CBL-compasswww.tandfonline.comFull article: Challenge based learning in higher educationwww.tandfonline.comTrends and Challenges of Project-Based Learning in Computer Science and Engineering Education | Proceedings of the 15th International Conference on Education Technology and Computersdoi.orgEnabling Computer Science Students to Choose Their Own Adventure in a Mandatory and Curricular Challenge-Based Learning Course | IEEE Conference Publication | IEEE Xploreieeexplore.ieee.org(PDF) Challenge Based Learning in Engineering Educationwww.academia.eduFull article: What is the structure of a Challenge Based Learning project? A shortitudinal trajectory analysis of student process behaviours in an interdisciplinary engineering coursewww.tandfonline.com(PDF) Challenge‐based learning implementation in engineering education: A systematic literature reviewwww.researchgate.netChallenge‐based learning implementation in engineering education: A systematic literature review - Doulougeri - 2024 - Journal of Engineering Education - Wiley Online Libraryonlinelibrary.wiley.comImplementation of the challenge-based learning approach in Academic Engineering Programs | International Journal on Interactive Design and Manufacturing (IJIDeM)link.springer.comChallenge-based learning an emergent educational model for Engineering Education in the post-COVID era - IEEE Teaching Excellence Hubteaching.ieee.orgDoneLet me search for a few more recent articles to give you a comprehensive list.Searched the webchallenge based learning computer science 2020-202410 resultsChallenges and Opportunities for Computer Sciencecsed.acm.orgChallenge-based learning - Wikipediaen.wikipedia.orgRecap of the 2024 North American Student Challengewww.computer.orgGrok Academygroklearning.comTrends and Challenges of Project-Based Learning in Computer Science and Engineering Education | Proceedings of the 15th International Conference on Education Technology and Computersdl.acm.orgChallenge Based Learningeducation.apple.comChallenge-Based Learning | Teaching Enhancement Unitwww.dcu.ie2024 North American Student Challengewww.computer.orgA framework for capturing student learning in challenge-based learning - Kerstin Helker, Miguel Bruns, Isabelle MMJ Reymen, Jan D Vermunt, 2025journals.sagepub.comFull article: Conceptualising variety in challenge-based learning in higher education: the CBL-compasswww.tandfonline.comDonePerfect! I've found several excellent recent articles on challenge-based learning in computer science and engineering education. Here are 6 high-quality articles published within the last 5 years:
+6 Recommended Articles on Challenge-Based Learning in CS/Engineering Education
+1. Doulougeri et al. (2024) - ""Challenge-based learning implementation in engineering education: A systematic literature review""
+
+Published in Journal of Engineering Education (March 2024)
+A comprehensive systematic review analyzing 48 empirical studies from 2010-2021
+Covers implementation variations, difficulties, and lessons learned in engineering curricula
+Link: https://onlinelibrary.wiley.com/doi/full/10.1002/jee.20588
+
+2. Helker et al. (2025) - ""A framework for capturing student learning in challenge-based learning""
+
+Published in SAGE Journals (2025)
+Focuses on student learning processes in CBL across multiple engineering departments including Computer Science
+Includes empirical research from Mechanical Engineering, Mathematics and Computer Science, Electrical Engineering
+Link: https://journals.sagepub.com/doi/full/10.1177/14697874241230459
+
+3. IEEE (2024) - ""Enabling Computer Science Students to Choose Their Own Adventure in a Mandatory and Curricular Challenge-Based Learning Course""
+
+Published in IEEE Conference Publications (2024)
+Describes implementation of ""Choose Your Own Adventure in Challenge-Based Learning"" (CYOA-CBL) scaffold
+Specifically focused on computer science students
+Link: https://ieeexplore.ieee.org/document/10893335/
+
+4. van den Beemt et al. (2022) - ""Conceptualising variety in challenge-based learning in higher education: the CBL-compass""
+
+Published in European Journal of Engineering Education (2022)
+Develops a conceptual framework for assessing variation in CBL
+Includes implementation examples in CS and computational sciences
+Link: https://www.tandfonline.com/doi/full/10.1080/03043797.2022.2078181
+
+5. Leijon et al. (2022) - ""Challenge based learning in higher education""
+
+Published in Innovations in Education and Teaching International (2021, online 2022)
+Maps patterns in CBL research in higher education from 2009-2020
+Covers transformation from tech company concept to higher education method
+Link: https://www.tandfonline.com/doi/full/10.1080/14703297.2021.1892503
+
+6. Membrillo-Hernández et al. (2021) - ""Implementation of the challenge-based learning approach in Academic Engineering Programs""
+
+Published in International Journal on Interactive Design and Manufacturing (July 2021)
+Details the Tec21 Educational Model implementation with CBL
+Covers Mechatronics and Biotechnology engineering areas
+Link: https://link.springer.com/article/10.1007/s12008-021-00755-3
+
+All six articles are peer-reviewed, published within the last 5 years, and specifically address challenge-based learning in computer science and/or engineering education contexts. They provide both theoretical frameworks and practical implementation examples.",3,"While some of the sources were satisfactory, most of them were either our of date or not revelant enough to the topic"
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How do I control servo motors on Raspberry Pi using PWM",5-Feb,https://www.digikey.com/en/maker/tutorials/2021/how-to-control-servo-motors-with-a-raspberry-pi,2,"Useful it explained PWM signals, duty cycles, and servo control on Raspberry PI"
+"Miles, Aime, and Preston",Website,Website,Google Search 'Xiaor geek esp32 xr corgi bionic manual',5-Feb,https://manuals.plus/ne/category/xiaor-geek,1,Website was not in English
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How do I run multiple funcitons in parallel using Python threading",6-Feb,https://realpython.com/intro-to-python-threading/,3,"Explains how to create Thread objects, start them, wait for completion with.join()"
+"Miles, Aime, and Preston",Video,Website,"google: ""How do I use the gpiozero library to control motors",6-Feb,https://www.instructables.com/Playing-With-Electronics-Raspberry-GPIO-Zero-Libra/,4,Decent tutorial showing basics for controlling motors. Helpful.
+"Miles, Aime, and Preston",Video,Website,"google:""How do I control servo motors on Raspberry Pi",6-Feb,https://www.raspberrypi-spy.co.uk/2018/02/basic-servo-use-with-the-raspberry-pi/,4,Tutorial showing servo controls with gpiozerio including Python code examples
+Martin&Ricardo,AI,Claude,Comminication between PiCar and Bittle,2/6/2026,Bittle as server client and recieving from the PiCar,5,"Bittle as TCP client: Program the Bittle to connect to your Pi's socket server
+Shared server: Both connect to a central server (could be a laptop) that coordinates commands
+HTTP requests: If Bittle runs a simple web server, your Pi could send HTTP commands"
+Martin&Ricardo,Company,Website,Hardware specs,2/6/2026,https://www.arduino.cc/,5,Getting a better understanding of the kind of hardware our partner group has. 
+Martin&Ricardo,Peer,Classmate,What does your bot have as far as hardware?,2/6/2026,Brief hardware explanation,4,Was able to inform Martin and I on the hardware in the bittle which made it easier to do research.
+Martin&Ricardo,AI,Cluade,How to implement TCP socket communication between PiCar and Bittle,2/8/2026,"Technical guidance on network architecture options (TCP client, shared server, HTTP). Recommended extending existing PiCar socket implementation to include Bittle as additional client.",5,Helped clarify that the TCP pattern already working for PiCar leader-follower could extend to Bittle coordination. Confirmed WiFi communication as most flexible approach given existing infrastructure.
+Martin&Ricardo,AI,ChatGPT,How to synchronize movement timing between two robots,2/9/2026,"ChatGPT recommended using timestamps, fixed delays, or acknowledgment messages so both robots begin actions simultaneously.",4,"Directly applicable to the synchronized dance requirement (spin, forward, backward)."
+Martin&Ricardo,AI,Claude,How to design a simple protocol for synchronized robot actions,2/9/2026,"Claude proposed short command packets such as CMD_SPIN, CMD_FORWARD, and CMD_LIGHT_ON, reducing parsing overhead.",4,Very effective for low-latency communication and reliable execution on limited hardware.
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How do I synchronize multiple threads in Python for simultaneous robot control?""",10-Feb,https://www.geeksforgeeks.org/python/multithreading-in-python-set-2-synchronization/,4,Very useful and informative
+"Miles, Aime, and Preston",AI,Claude,How do I synchronize three different robots using Corgi robot wifi + 2 PiCars,10-Feb,Claude outlined a strategy how to complete this,4,We ended up using the strategy outlined by Claude
+"Miles, Aime, and Preston",AI,Claude,Corgi robot's wave command isnt working. How to troubleshoot?,10-Feb,"Claude generated a file that tests different command formats and methods, then by running it we where able to identify which command works",5,Very Useful
+"Miles, Aime, and Preston",AI,Claude,Can you help me find which servo controls the claw on my PiCar?,10-Feb,Claude generated a file that tests each servo. The script handled the hardware interaction and gave prompts for identifying which servo controlled what function,5,Very useful
+"Miles, Aime, and Preston",AI,ChatGPT,Best way to communicate with the XiaoRGeek XR-Corgi,10-Feb,Corgi is unable to connect to wifi. It creates its own Wifi network that other devices can connect to.,3,Pretty informative resource although the wifi connection created by the corgi is weak
+"Miles, Aime, and Preston",Peer,Christian,What WIFI network does the Corgi Create and what is its IP ad,10-Feb,Gave the wifi that the Corgi creates,5,Useful for this project
+Martin&Ricardo,AI,ChatGPT,How to trigger lights and arm movements in synchronized routines,2/10/2026,"ChatGPT explained mapping motion commands to optional actions like LEDs or arm movement, allowing robots with different capabilities to still synchronize.",4,Important for handling feature differences between Bittle and PiCar Pro.
+Martin&Ricardo,AI,ChatGPT,How can one computer send commands to two robots simultaneously?,2/11/2026,ChatGPT explained that a single computer can control multiple robots by opening separate communication channels (such as multiple serial ports or network sockets) and sending synchronized command messages.,3,"Useful for understanding centralized control architecture, but further research is needed on real-time timing accuracy."
+Martin&Ricardo,AI,ChatGPT,How can one computer control two robots at the same time without interference?,2/11/2026,"ChatGPT explained using separate communication channels (e.g., two serial connections or two network sockets) so commands are sent independently but triggered simultaneously.",4,Helped clarify how a single controller can manage multiple robots while avoiding command collisions.
+Martin&Ricardo,Company,Website,Petoi Bittle API documentation and command reference,2/11/2026,https://docs.petoi.com/,4,Official documentation for understanding Bittle's communication protocols and available commands for integration with PiCar system.
+Martin&Ricardo,Company,Website,PiCar Pro LED and servo control documentation,2/11/2026,https://www.adeept.com/learn/detail-50.html,5,"Provides concrete examples for controlling lights and servos, enabling visual synchronization during the dance."
+Martin&Ricardo,Peer,Classmate,Serial command format for Bittle movements,2/11/2026,Clarification on how the bittle functions,5,Vincent gave me some sample code of how they were able to run the bittle last time which was very helpful.
+Martin&Ricardo,AI,Claude,What communication methods are best for synchronizing multiple robots?,2/12/2026,"Claude compared Wi-Fi, Bluetooth, and serial communication, explaining that Wi-Fi allows higher bandwidth and flexibility while serial provides more predictable timing for simple command exchange.",4,Helped narrow down potential communication options before implementation begins.
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How do robots detect obstacles without touch sensors""",20-Feb,https://www.seeedstudio.com/blog/2019/12/23/distance-sensors-types-and-selection-guide/,3,Useful for future
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""HSV color space explained""",20-Feb,https://programmingdesignsystems.com/color/color-models-and-color-spaces/,3,Helped understand HSV is useful for color detection
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How does PiCar camera work""",20-Feb,https://pip-assets.raspberrypi.com/categories/652-raspberry-pi-camera-module-2/documents/RP-008156-DS-2-picamera2-manual.pdf?disposition=inline,2,A little useful
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""How to SSH into Raspberry Pi from Windows""",20-Feb,https://www.raspberrypi.com/documentation/computers/remote-access.html,2,Useful  
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""PWM motor speed control Raspberry Pi""",20-Feb,https://realpython.com/python-raspberry-pi/#using-pwm,3,Useful
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""Raspberry Pi camera resolution and frame rate settings""",20-Feb,https://picamera.readthedocs.io/en/release-1.13/fov.html,3,Useful
+Martin&Ricardo,AI,ChatGPT,How to automate bump detection without controller input?,2/20/2026,Recommended using continuous sensor polling loop with conditional trigger (if distance < threshold → back up + spin). Helped convert manual testing code into fully autonomous loop.,4,Directly applied to Sprint requirement (no controllers).
+Martin&Ricardo,AI,Claude,Best way to synchronize two robots after collision?,2/20/2026,Suggested short delay + fixed-duration spin instead of real-time handshake to reduce network latency issues.,4,Simplified logic since perfect sync wasn’t required—just simultaneous reaction.
+Martin&Ricardo,Company,Website,Bittle touch/IR sensor configuration,2/21/2026,Used Petoi documentation to confirm correct port mapping and command structure for sensor reading.,4,Helped fix incorrect port assignment issue.
+Martin&Ricardo,Peer,Wyatt,Why isn’t Bittle reacting to touch sensor?,2/21/2026,Determined touch sensor unreliable; switched to IR sensor for consistent collision detection.,5,Major breakthrough for automation reliability.
+Martin&Ricardo,AI,ChatGPT,How to connect two robots to same WiFi network?,2/22/2026,Confirmed both bots must share same SSID and subnet. Helped configure PiCar successfully; Bittle partially connected.,3,Bittle WiFi inconsistent.
+Martin&Ricardo,Other,Team Testing,Can both bots move forward continuously without controller?,2/22/2026,PiCar successfully ran autonomous forward loop via WiFi; Bittle initially stopped due to power fluctuation but later stabilized.,3,Power management affected reliability.
+Martin&Ricardo,AI,Claude,How to design multi-bot bump-spin logic without central controller?,2/24/2026,Proposed fully independent logic: each bot runs identical loop (forward → detect → reverse → spin → repeat twice).,5,Perfectly aligned with sprint requirement (all automated).
+Martin&Ricardo,AI,ChatGPT,How to use Raspberry Pi as network hub for robots?,2/24/2026,Explained using socket server hosted on PiCar’s Raspberry Pi to broadcast state messages.,4,"Useful concept, but not fully required since full automation was achieved locally."
+Martin&Ricardo,Other,Team Testing,Did both bots complete bump-spin twice with each other?,2/25/2026,Successfully achieved forward → bump → reverse → spin cycle twice. Some timing mismatch but functional.,4,Met sprint goal technically.
+Martin&Ricardo,Peer,Trevor,Why is Bittle not detecting collisions consistently?,2/25/2026,Determined IR detection angle was narrow; adjusted positioning and threshold distance value.,4,Sensor calibration improved success rate.
+Martin&Ricardo,AI,ChatGPT,Can Bluetooth replace WiFi for multi-bot communication?,2/26/2026,Explained Bluetooth latency and pairing limitations; WiFi preferred for scalability.,3,Helpful comparison but WiFi remained primary method.
+Martin&Ricardo,Reflection,Team,"Were all requirements met (no controllers, automated, sensors)?",2/26/2026,Yes. Controllers removed. Autonomous loops implemented. IR sensor used as touch detection mechanism.,5,Sprint #4–5 completed.
+"Miles, Aime, and Preston",AI,Claude,How to use picar camera for distance detection,27-Feb,Claude generated a testing script and color detection code,5,Complete working solution
+"Miles, Aime, and Preston",AI,Claude,How to detect distance using camera instead of touch sensor,27-Feb,Claude recommended using color coverage percentage as proxy for distance meaning more color = closer object,5,Working solution
+"Miles, Aime, and Preston",AI,Claude,How to calibrate color detection for my specific colored paper,27-Feb,Claude created Auto-calibration that captures HSV values from center of frame on startup,5,Made detection work for any color
+"Miles, Aime, and Preston",AI,Claude,How to test detection threshold so robot detects at right distance,27-Feb,Claude added a testing mode that showed live percentages and adjusted threshold for detection,5,Real-time feadback made tuning easier
+"Miles, Aime, and Preston",Provided Instructions,Website,"google:""OpenCV HSV Color detection Python""",27-Feb,https://docs.opencv.org/4.x/df/d9d/tutorial_py_colorspaces.html,3,Background on how HSV color detection works
+"Miles, Aime, and Preston",Peer,Justin,Best way to simulate 'bump'?,27-Feb,"Justin mentioned: 'Once color is detected, delay a couple seconds before reacting to simulate 'bump''",5,Very useful
+Martin&Ricardo,AI,ChatGPT,How to enable bot-to-bot communication without WiFi?,3/10/2026,Suggested BLE using bleak on Raspberry Pi. Successfully implemented communication between PiCar and Bittle.,5,Replaced WiFi completely.
+Martin&Ricardo,AI,Claude,Why isn’t TCP working between robots?,3/10/2026,Identified university WiFi client isolation blocking device-to-device communication.,5,Saved time debugging non-code issue.
+Martin&Ricardo,AI,ChatGPT,How to send BLE commands in Python?,3/11/2026,Used async bleak client with UART characteristic writes; commands sent as byte strings.,4,Minor debugging needed.
+Martin&Ricardo,Other,Team Testing,Can PiCar connect to Bittle over BLE?,3/11/2026,Connected to PetoiBLE-016A and successfully sent commands.,5,First successful inter-robot link.
+Martin&Ricardo,Other,Team Testing,Does proximity trigger both robots?,3/12/2026,PiCar detected <2 cm and triggered both its own motion + Bittle via BLE.,5,Fully autonomous behavior achieved.
+Martin&Ricardo,Other,Team Testing,Can bump-spin run twice automatically?,3/12/2026,Both robots executed backup + spin twice after trigger.,5,Meets sprint requirement.
+Martin&Ricardo,AI,ChatGPT,Why is ultrasonic sensor inconsistent?,3/17/2026,Recommended lowering threshold and adding debounce delay. Adjusted to ~2 cm.,5,Eliminated false positives.
+Martin&Ricardo,Other,Team Testing,Does bump-spin execute reliably?,3/17/2026,Both robots consistently completed full routine twice.,5,Stable system achieved.
+Martin&Ricardo,AI,Claude,How to sync robots without network delay?,3/18/2026,Suggested fixed-duration routines instead of real-time sync.,4,Simplified coordination logic.
+Martin&Ricardo,Other,Team Testing,Can TCP sockets work on campus WiFi?,3/18/2026,Failed due to client isolation; worked on hotspot.,3,Confirmed environment limitation.
+"Miles, Aime, and Preston",AI,Claude,How to communicate to a bittle from Picar?,3/19,Claude outlined process for communication,5,Very useful
+"Miles, Aime, and Preston",Provided instructions,Github,How to communicate to a bittle,3/19,https://github.com/guen-a-park/Petoi-Bittle,3,Useful
+"Miles, Aime, and Preston",Provided instructions,Website,"google:""petoi bittle commands ble""",3/19,https://docs.petoi.com/getting-started-guide,3,Useful
+"Miles, Aime, and Preston",Provided instructions,Website,"google:""how to use ble in python""",3/19,https://forum.arduino.cc/t/optimal-ble-connection-broadcast-disconnect-cycle-with-python-bleak-and-arduinoble-h-library/1198932,3,Useful
+"Miles, Aime, and Preston",Documentation,Website,What are Bittle serail commands,3/19,"Found command list: kwkF (walk), kbk (back), d (stop)",4,Very helpful
+"Miles, Aime, and Preston",Documentation,Stack overflow,Python async BLE examples,3/19,Found examples using asyncio with bleak library,3,Helpful
+Martin&Ricardo,Reflection,Team,What communication method works best?,3/19/2026,BLE chosen as primary method due to reliability and simplicity.,5,Final architecture decision.
+Martin&Ricardo,AI,ChatGPT,How to expand to more robots (Corgi/mBot)?,3/22/2026,Suggested modular communication layer for multi-bot support.,4,Implementation in progress.
+"Miles, Aime, and Preston",AI,Claude,How to send serial commands over BLE?,3/25,Explained UART service UUIDs and write_gatt_char method,4,Very informative
+"Miles, Aime, and Preston",AI,Claude,How to connect Bittle and Picar?,3/25,Claude mentioned BLE migt be the best approach,5,Very relevant and useful
+"Miles, Aime, and Preston",Peer,John & Vincent,How to connect Bittle and Picar?,3/25,John and Vincent had connected to Picar in the past so they shared some code that might help,5,Very useful
+"Miles, Aime, and Preston",Peer,John & Vincent,What is the name of bittle in scanner?,3/25,Petoi,5,Very useful
+"Miles, Aime, and Preston",AI ,Claude,virtual environment error on raspberry pi,3/25,Helped fix issue,5,Fixed pip install issue
+"Miles, Aime, and Preston",Peer,John & Vincent,Tested coordinated movement ,3/25,Ran demo together to confirm that both bots move in sync,5,Confirmed successful integration
+"Miles, Aime, and Preston",AI,Claude,"I need help being able to see what's on my arduino. It's a Nano 33 BLE Sense with headers. I'm connecting it to my laptop with a usb, but don't see it under this PC.",3/25,"I can help you troubleshoot why your Arduino Nano 33 BLE Sense isn't showing up on your PC. Let me search for some current information about common connection issues with this board.Searched the webSearched the webHere are the most common solutions for getting your Arduino Nano 33 BLE Sense to show up on your PC:
+Quick Troubleshooting Steps:
+1. Check your USB cable
+Many USB cables only provide power and not data transfer capability Arduino Forum. Make sure you're using a cable that supports both power and data.
+2. Try the double-tap reset trick
+Press the small white reset button on your Nano 33 BLE Sense twice quickly (within about half a second). This puts the board into bootloader mode, which should make it appear as a COM port on your computer.
+3. Install the board package
+In Arduino IDE, you need to install the ""Arduino Mbed OS Nano Boards"" (previously called ""Arduino nRF528x Boards"") package through Tools > Board > Boards Manager. Search for ""Nano 33 BLE"" and install it.
+4. Check Device Manager (Windows)
+
+Open Device Manager (right-click Start menu → Device Manager)
+Look under ""Ports (COM & LPT)"" for your Arduino
+If you see ""Unknown USB Device"" or a device with a yellow warning icon, you may have a driver issue
+After double-tapping reset, the COM port number might change (indicating bootloader mode)
+
+5. Try different USB ports
+Some USB ports work better than others. Try different USB ports on your computer, preferably USB 2.0 ports if you have them.
+6. Check if the board powers on
+The board should come pre-loaded with a blink sketch, so an LED should be flashing at approximately one-second intervals Arduino Forum. If nothing lights up, this could indicate a hardware or power issue.
+Which operating system are you using? And when you connect the board, do you see any LEDs light up or blink?",3,
+"Miles, Aime, and Preston",AI,ChatGPT,Why does my TCP socket randomly disconnect between robots?,4/1,"Random TCP disconnections between robots are usually not “random”; they come from a small set of predictable failure modes. On Raspberry Pi–based robots, the most common causes are below, along with concrete checks and fixes.
+
+1) Network instability (most common)
+
+Robots on Wi-Fi frequently drop packets or briefly lose connectivity.
+
+Typical causes:
+
+Weak signal / interference
+Roaming between access points
+Power-saving Wi-Fi behavior
+
+Checks:
+
+ping <other_robot_ip>
+
+Look for:
+
+Packet loss
+Latency spikes
+
+Mitigations:
+
+Use a dedicated router or hotspot
+Keep robots close to AP
+Disable Wi-Fi power saving:
+sudo iw dev wlan0 set power_save off
+2) No keepalive / idle timeout
+
+If your socket sits idle, routers or OS networking stacks may close it.
+
+Fix: enable TCP keepalive
+
+sock.setsockopt(socket.SOL_SOCKET, socket.SO_KEEPALIVE, 1)
+
+On Linux, you can further tune:
+
+sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_KEEPIDLE, 30)
+sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_KEEPINTVL, 10)
+sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_KEEPCNT, 3)
+
+Alternative: implement an application-level heartbeat:
+
+sock.send(b""PING"")
+3) Blocking or stalled code
+
+If your program:
+
+blocks on recv()
+freezes during motor control
+or delays too long
+
+…the connection may time out or be reset.
+
+Fix:
+Use timeouts:
+
+sock.settimeout(5)
+
+And handle exceptions:
+
+try:
+    data = sock.recv(1024)
+except socket.timeout:
+    print(""Timeout, still alive"")
+4) One side crashes or restarts
+
+If one robot:
+
+crashes
+restarts script
+loses power
+
+…the other side sees a disconnect.
+
+Fix:
+
+Add reconnection logic
+Log disconnect events
+
+Example:
+
+while True:
+    try:
+        sock.connect((host, port))
+        break
+    except:
+        time.sleep(2)
+5) Port reuse / improper socket closing
+
+If sockets are not closed cleanly, you can get inconsistent behavior.
+
+Fix:
+
+sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+
+Always close:
+
+sock.close()
+6) Firewall or OS limits
+
+Less common but possible:
+
+Firewall rules
+Too many open sockets
+Ephemeral port exhaustion
+
+Check:
+
+sudo ufw status
+7) Power issues (very common in robots)
+
+Undervoltage on Raspberry Pi can cause:
+
+Wi-Fi dropouts
+USB resets
+Network instability
+
+Check:
+
+vcgencmd get_throttled
+
+If not 0x0, you have power issues.
+
+8) Message framing errors (logic bug)
+
+If you assume:
+
+recv(1024)
+
+returns a full message, your protocol may break and cause disconnects.
+
+Fix: use delimiters or fixed-length messages:
+
+data = sock.recv(1024)
+if not data:
+    print(""Connection closed"")
+Minimal robust pattern
+import socket
+import time
+
+while True:
+    try:
+        sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        sock.settimeout(5)
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_KEEPALIVE, 1)
+
+        sock.connect((""192.168.1.10"", 5000))
+        print(""Connected"")
+
+        while True:
+            sock.send(b""PING"")
+            data = sock.recv(1024)
+            time.sleep(2)
+
+    except Exception as e:
+        print(""Disconnected:"", e)
+        time.sleep(2)
+Most likely causes (ranked for robots)
+Wi-Fi instability
+No keepalive / heartbeat
+Power issues
+Blocking code
+Missing reconnection logic
+What to do next
+
+To diagnose precisely, provide:
+
+Your socket code (client + server)
+How often it disconnects
+Whether it happens during movement or idle
+Network setup (hotspot, router, direct connection)
+
+With that, the failure mode can be narrowed to a specific line of code or system behavior.",5,"It provided multiple solutions to the possible problem. While number 2 solved it, the extra solutions contained useful commands for future use."

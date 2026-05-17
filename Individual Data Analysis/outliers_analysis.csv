@@ -1,0 +1,10 @@
+Category,Outlier Count,Outlier Values
+Provided Instructions,6,"[4.0, 2.0, 2.0, 4.0, 2.0, 2.0]"
+AI,1,[2.0]
+Forum,1,[5.0]
+Peer,1,[4.0]
+Company,0,[]
+Website,0,[]
+Other,0,[]
+Video,0,[]
+Documentation,0,[]

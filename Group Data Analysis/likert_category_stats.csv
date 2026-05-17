@@ -1,0 +1,42 @@
+Category,Category Details,Mean,Median,Mode,Max,Min,Consistency
+AI,ChatGPT,3.8095238095238093,4.0,4,5,2,0.19
+AI,Claude,4.225806451612903,4.0,5,5,3,1.0
+AI,Cluade,5.0,5.0,5,5,5,0.0
+Company,Adeept.Com,4.0,4.0,4,4,4,0.0
+Company,Github,5.0,5.0,5,5,5,0.0
+Company,Pdf,4.0,4.0,4,4,4,0.0
+Company,Technical Specifications,5.0,5.0,5,5,5,0.0
+Company,Video,3.0,3.0,3,3,3,0.0
+Company,Website,4.388888888888889,5.0,5,5,2,0.61
+Company,Youtube Video,4.0,4.0,4,4,4,0.0
+Documentation,Stack Overflow,3.0,3.0,3,3,3,0.0
+Documentation,Website,4.0,4.0,4,4,4,0.0
+Forum,Github Issues,5.0,5.0,5,5,5,0.0
+Forum,Raspberry Pi,1.0,1.0,1,1,1,0.0
+Forum,Raspbery Pi,2.0,2.0,2,2,2,0.0
+Forum,Reddit,2.0,2.0,1,3,1,1.0
+Other,Claude,4.0,4.0,4,4,4,0.0
+Other,Software,5.0,5.0,5,5,5,0.0
+Other,Team Testing,4.285714285714286,5.0,5,5,3,0.71
+Peer,Alex,5.0,5.0,5,5,5,0.0
+Peer,Andru,5.0,5.0,5,5,5,0.0
+Peer,Chloe & Susana,5.0,5.0,5,5,5,0.0
+Peer,Christian,5.0,5.0,5,5,5,0.0
+Peer,Classmate,4.5,4.5,4,5,4,0.5
+Peer,John & Vincent,5.0,5.0,5,5,5,0.0
+Peer,Justin,5.0,5.0,5,5,5,0.0
+Peer,Miles,4.0,4.0,4,4,4,0.0
+Peer,Nolan,5.0,5.0,5,5,5,0.0
+Peer,Trevor,4.0,4.0,4,4,4,0.0
+Peer,Wyatt,5.0,5.0,5,5,5,0.0
+Provided Instructions,Github,3.0,3.0,3,3,3,0.0
+Provided Instructions,Repository,4.0,4.0,4,4,4,0.0
+Provided Instructions,Website,2.8,3.0,3,4,2,0.2
+Reflection,Team,5.0,5.0,5,5,5,0.0
+Video,Adeept Picar Pro Setup Phase,3.0,3.0,3,3,3,0.0
+Video,Website,4.0,4.0,4,4,4,0.0
+Video,Youtube,3.3333333333333335,3.0,3,4,3,0.33
+Website,Adeept.Com,4.0,4.0,4,4,4,0.0
+Website,Pdf,4.0,4.0,4,4,4,0.0
+Website,Research Paper Repository,4.0,4.0,4,4,4,0.0
+Website,Website,1.0,1.0,1,1,1,0.0

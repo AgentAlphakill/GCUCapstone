@@ -1,0 +1,269 @@
+Category,Category Details,Mean,Median,Mode,Max,Min,Consistency
+AI,Chat Gpt,3.0,3.0,3.0,3.0,3.0,0.0
+AI,ChatGPT,3.985294117647059,4.0,5.0,5.0,1.0,1.01
+AI,ChatGPT+,3.7777777777777777,4.0,4.0,5.0,3.0,0.22
+AI,Claude,3.9358974358974357,4.0,5.0,5.0,1.0,1.06
+AI,Claude Sonnet 4.5,3.2222222222222223,3.0,3.0,5.0,2.0,0.22
+AI,Cluade,5.0,5.0,5.0,5.0,5.0,0.0
+AI,Gemini,3.5869565217391304,4.0,4.0,5.0,1.0,0.41
+AI,Githhub Copilot,5.0,5.0,5.0,5.0,5.0,0.0
+AI,Github Copilot,5.0,5.0,5.0,5.0,5.0,0.0
+AI,Google Drive Testing Logs,4.0,4.0,4.0,4.0,4.0,0.0
+AI,Google Gemini,4.0,4.0,3.0,5.0,3.0,1.0
+AI,Google Gemini Ai Overview Of Search,4.0,4.0,4.0,4.0,4.0,0.0
+AI,Google Gemini Ai Search,3.7333333333333334,4.0,4.0,5.0,2.0,0.27
+AI,Gpt-5 Mini,4.166666666666667,5.0,5.0,5.0,2.0,0.83
+AI,Https://ChatGPT.Com/,4.5,4.5,4.0,5.0,4.0,0.5
+AI,Https://Claude.Ai/Chat/D5Dd0E78-Bd5A-4B71-9329-B8Dc26Ef6F95 Claude Ai,4.0,4.0,3.0,5.0,3.0,1.0
+AI,Https://Claude.Ai/New,3.0,3.0,1.0,5.0,1.0,2.0
+AI,Https://Gemini.Google.Com/,2.0,2.0,2.0,2.0,2.0,0.0
+AI,Robot Catalog Images,5.0,5.0,5.0,5.0,5.0,0.0
+AI,Robot Google Drive Resources,5.0,5.0,5.0,5.0,5.0,0.0
+AI,Xiaorgeek Corgi Protocol Specification,5.0,5.0,5.0,5.0,5.0,0.0
+AI,"Xr-Corgi Manual, Sample .Sb3 Projects, Company Videos",4.0,4.0,4.0,4.0,4.0,0.0
+Company,Adeept,4.0,4.0,4.0,4.0,4.0,0.0
+Company,Adeept Assembly Introduction,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Adeept Github,3.6666666666666665,4.0,4.0,4.0,3.0,0.33
+Company,Adeept Official,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Adeept Online Tutorials – Installing & Configuring The Robot,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Adeept Tutorial Html,4.666666666666667,5.0,5.0,5.0,4.0,0.33
+Company,Adeept Video On Html,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Adeept Video Tutorials,4.0,4.0,4.0,4.0,4.0,0.0
+Company,Adeept Website,4.5,4.5,4.0,5.0,4.0,0.5
+Company,Adeept.Com,4.0,4.0,4.0,4.0,4.0,0.0
+Company,Bittle App,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Code (Github),5.0,5.0,5.0,5.0,5.0,0.0
+Company,Faqs On Mbot Mega,3.0,3.0,3.0,3.0,3.0,0.0
+Company,Github,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Github Repo,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Google Query,2.0,2.0,2.0,2.0,2.0,0.0
+Company,Https://Bittle.Petoi.Com/ User Manual,3.0,3.0,2.0,4.0,2.0,1.0
+Company,Https://Bittle.Petoi.Com/5-Board-Configuration,1.0,1.0,1.0,1.0,1.0,0.0
+Company,Https://Docs.Petoi.Com/Desktop-App/Skill-Composer/Interface/Bittle-Bittle-X,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Https://Github.Com/Orgs/Petoicamp/Repositories?Type=All,3.3333333333333335,4.0,4.0,4.0,2.0,0.67
+Company,Main Website,2.5,2.5,2.0,3.0,2.0,0.5
+Company,Makeblock,4.5,4.5,4.0,5.0,4.0,0.5
+Company,Pdf,4.0,4.0,4.0,4.0,4.0,0.0
+Company,Pdf File,3.0,3.0,3.0,3.0,3.0,0.0
+Company,Program Mbot Mega With Raspberry Pi In Python,3.0,3.0,3.0,3.0,3.0,0.0
+Company,Provided Instruction,4.0,4.0,4.0,4.0,4.0,0.0
+Company,Provided Instrustion,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Technical Specifications,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Video,3.0,3.0,3.0,4.0,2.0,0.0
+Company,Website,4.2272727272727275,4.5,5.0,5.0,2.0,0.77
+Company,"Website Documentation -
+Https://Docs.Petoi.Com/Extensible-Modules/Ir-Distance-Sensor-Double-Infrared-Reflection-Sensor",4.0,4.0,4.0,4.0,4.0,0.0
+Company,"Website Documentation - 
+Https://Docs.Petoi.Com/Communication-Modules/Dual-Mode-Bluetooth",5.0,5.0,5.0,5.0,5.0,0.0
+Company,"Website Documentation - 
+Https://Docs.Petoi.Com/Communication-Modules/Wifi-Esp8266",4.0,4.0,4.0,4.0,4.0,0.0
+Company,"Website Documentation - Docs.Petoi.Com (Ir Sensor Module) 
+Https://Docs.Petoi.Com/Extensible-Modules/Ir-Distance-Sensor-Double-Infrared-Reflection-Sensor?Utm",4.0,4.0,4.0,4.0,4.0,0.0
+Company,"Website Manual
+Https://Www.Adeept.Com/Learn/Tutorial-238.Html",4.0,4.0,4.0,4.0,4.0,0.0
+Company,"Website Manual - 
+Https://Bittle.Petoi.Com/4-Connect-The-Wires",5.0,5.0,5.0,5.0,5.0,0.0
+Company,"Website Manual - 
+Https://Bittle.Petoi.Com/6-Calibration",4.0,4.0,4.0,4.0,4.0,0.0
+Company,Website Manual - Docs.Petoi.Com,3.0,3.0,3.0,3.0,3.0,0.0
+Company,Youtube Video,4.0,4.0,4.0,4.0,4.0,0.0
+Documentation,Stack Overflow,3.0,3.0,3.0,3.0,3.0,0.0
+Documentation,Website,4.0,4.0,4.0,4.0,4.0,0.0
+Forum,Adeept Forum,1.5,1.5,1.0,2.0,1.0,0.5
+Forum,Adeept Picar Pro V2 Code Repository (Github),5.0,5.0,5.0,5.0,5.0,0.0
+Forum,"Arduino Forum / Esp8266 Networking 
+Https://Forum.Arduino.Cc/T/More-Correct-Way-To-Send-And-Receive-Data-Over-Wifi-Using-Http-Between-Esp8266/1142646?Utm=True",3.0,3.0,3.0,3.0,3.0,0.0
+Forum,Cs Discord Server,3.0,3.0,2.0,4.0,2.0,1.0
+Forum,Discord,5.0,5.0,5.0,5.0,5.0,0.0
+Forum,Forum Arduino,3.0,3.0,3.0,3.0,3.0,0.0
+Forum,Github Issues,5.0,5.0,5.0,5.0,5.0,0.0
+Forum,Https://Electronics.Stackexchange.Com/Questions/395337/Is-It-Possible-To-Send-Multiple-Data-Bits-On-A-Single-Wire-At-Once,4.0,4.0,4.0,4.0,4.0,0.0
+Forum,Https://Github.Com/Hbldh/Bleak/Issues/1198,2.0,2.0,2.0,2.0,2.0,0.0
+Forum,Https://Www.Petoi.Camp/Forum/General-Discussions/Connecting-To-Bittle-Through-Wifi,2.0,2.0,2.0,2.0,2.0,0.0
+Forum,"Rasberry Pi Forum
+Https://Forums.Raspberrypi.Com/Viewtopic.Php?T=326875",3.0,3.0,3.0,3.0,3.0,0.0
+Forum,Raspberry Pi,1.0,1.0,1.0,1.0,1.0,0.0
+Forum,Raspbery Pi,2.0,2.0,2.0,2.0,2.0,0.0
+Forum,Reddit,2.0,2.0,2.0,3.0,1.0,0.0
+Forum,Stack Overflow,3.5,3.5,3.0,4.0,3.0,0.5
+Other,All-Class Data Collection Document (March 25Th Lab),5.0,5.0,5.0,5.0,5.0,0.0
+Other,Arduino Mbot Libraries,3.0,3.0,3.0,3.0,3.0,0.0
+Other,Bittle_Actions.Md - Command Reference,5.0,5.0,5.0,5.0,5.0,0.0
+Other,ChatGPT,4.0,4.0,3.0,5.0,3.0,1.0
+Other,Claude,4.5,4.5,4.0,5.0,4.0,0.5
+Other,Corgi Sensor Data Output - Distance Measurements,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Course Final Project Submission Checklist,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Course Sprint 3 Guidelines,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Dr. Bakke,3.0,3.0,1.0,5.0,1.0,2.0
+Other,Final Demo Video - Corgi + Bittle Synchronized With Obstacle Detection,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Final Sprint Evaluation Results,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Github: Robot Synchronization Examples,3.0,3.0,3.0,3.0,3.0,0.0
+Other,Google,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Google Ai Overview,3.0,3.0,3.0,3.0,3.0,0.0
+Other,Google Drive Lab Notes,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Google Scholar,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Https://Ieeexplore-Ieee-Org.Lopes.Idm.Oclc.Org/Document/11166089,3.0,3.0,3.0,3.0,3.0,0.0
+Other,Instructor,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Laptop_Dance_Controller.Py (Sprint 3),5.0,5.0,5.0,5.0,5.0,0.0
+Other,Professor,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Professor Ryan Woodward,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Robot Hardware Diagram,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Scan_Ble.Py Output - Ble Device Discovery,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Software,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Software Download,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 3 Demo Video Guidelines,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Sprint 3 Final Demo Evaluation,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 3 Observations,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Sprint 3 Peer Review Rubric,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Sprint 3 Requirements Document,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 3 Retrospective Notes,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 3 Team Meetings,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 3 Testing Logs,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Sprint 3 Testing Sessions,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 4-5 Guidelines – Bump-Spin Multi Bot,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 6 Guidelines - Multi-Bot Communication Verification,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Sprint 6 Guidelines – Multi Bot Communication Verification,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Team Post-Sprint Debrief,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Team Testing,4.285714285714286,5.0,5.0,5.0,3.0,0.71
+Other,Terminal Output Logs - Ble Debugging,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Test_Bittle_Commands.Py - Command Verification,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Unified_Dance_Corgi_Bittle.Py - Multi-Protocol Controller,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Unified_Dance_Corgi_Bittle_Readme.Md - Setup Guide,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Wednesday Lab – March 25Th Session,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Xiaorgeek Corgi Wifi Setup Guide,4.0,4.0,4.0,4.0,4.0,0.0
+Other,Xr Block Sample File: Basic Actions.Sb3,5.0,5.0,5.0,5.0,5.0,0.0
+Other,Xr Block Synchronized Actions (.Sb3),5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Aime Serge Tuyishime,4.25,4.0,4.0,5.0,4.0,0.25
+Peer,Alex,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Andreu,4.0,4.0,4.0,4.0,4.0,0.0
+Peer,Andrew,4.5,4.5,4.0,5.0,4.0,0.5
+Peer,Andrew (Ieee Student),4.0,4.0,4.0,4.0,4.0,0.0
+Peer,Andru,4.0,4.0,3.0,5.0,3.0,1.0
+Peer,Andru & Ysabelle,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Chloe,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Chloe & Susana,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Christian,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Christian Nshuti,3.0,3.0,1.0,5.0,1.0,2.0
+Peer,Classmate,4.5,4.5,4.0,5.0,4.0,0.5
+Peer,Classmate: Chloe,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Classmate: Jackson,3.0,3.5,4.0,4.0,1.0,1.0
+Peer,Classmate: John,2.0,2.0,2.0,2.0,2.0,0.0
+Peer,Classmate: Karik,4.666666666666667,5.0,5.0,5.0,4.0,0.33
+Peer,Classmate: Susana,2.0,2.0,2.0,2.0,2.0,0.0
+Peer,Classmate: Ysabelle,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Diego,1.0,1.0,1.0,1.0,1.0,0.0
+Peer,Even,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Gabe,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Jackson,4.0,4.0,4.0,4.0,4.0,0.0
+Peer,John,4.0,4.0,4.0,4.0,4.0,0.0
+Peer,John & Vincent,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Joshua,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Josuah Peek,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Justin,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Justin Zhang,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Karik,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Kian Knudegaard,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Luke,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Luke Hoyle,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Miles,4.0,4.0,4.0,4.0,4.0,0.0
+Peer,Nolan,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Preston,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Siusana,4.0,4.0,4.0,4.0,4.0,0.0
+Peer,Soren Haynes,3.0,3.0,3.0,3.0,3.0,0.0
+Peer,Sprint 3 Team Members,4.0,4.0,4.0,4.0,4.0,0.0
+Peer,Susana,4.75,5.0,5.0,5.0,4.0,0.25
+Peer,Tatum Hansen,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Thi,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Trevor,4.0,4.5,5.0,5.0,1.0,1.0
+Peer,Video,3.0,3.0,3.0,3.0,3.0,0.0
+Peer,Vince & Johnathan,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Wyatt,4.333333333333333,5.0,5.0,5.0,3.0,0.67
+Peer,Wyatt Lindseth,1.0,1.0,1.0,1.0,1.0,0.0
+Peer,Ysabelle,3.0,3.0,3.0,3.0,3.0,0.0
+Provided Instructions,Github,3.0,3.0,3.0,3.0,3.0,0.0
+Provided Instructions,Repository,4.0,4.0,4.0,4.0,4.0,0.0
+Provided Instructions,Website,2.8,3.0,3.0,4.0,2.0,0.2
+Reflection,Team,5.0,5.0,5.0,5.0,5.0,0.0
+Video,Adeept Official,2.0,2.0,2.0,2.0,2.0,0.0
+Video,Adeept Picar Pro Setup Phase,3.0,3.0,3.0,3.0,3.0,0.0
+Video,Building The Mbot Mega,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Cleverfiles,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Https://Www.Youtube.Com/Watch?V=0Oreodnypbu Tutorial,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Https://Www.Youtube.Com/Watch?V=8Ao5Vlmrwe4 Tutorial,3.0,3.0,3.0,3.0,3.0,0.0
+Video,Https://Youtube.Com/Shorts/6Xxvcse7Hvc?Si=Otjduei7Fll_Gxwo,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Iot Frontier,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Petoi Bittle Youtube Tutorial - Basic Commands,3.0,3.0,3.0,3.0,3.0,0.0
+Video,Robojax,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Website,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Xiaor Geek Xr-Corgi Demos,3.0,3.0,3.0,3.0,3.0,0.0
+Video,Xiaor Geek Xr-Corgi Tutorial Videos,3.0,3.0,3.0,3.0,3.0,0.0
+Video,Youtube,3.142857142857143,3.0,3.0,5.0,2.0,0.14
+Video,Youtube (Build Robots Better),3.0,3.0,3.0,3.0,3.0,0.0
+Video,Youtube (Chinedu Ernest),1.0,1.0,1.0,1.0,1.0,0.0
+Video,Youtube (Paul Mcwhorter),2.0,2.0,2.0,2.0,2.0,0.0
+Video,Youtube - Datasith,3.0,3.0,3.0,3.0,3.0,0.0
+Video,"Youtube: ""Python Socket Programming Tutorial""",4.0,4.0,4.0,4.0,4.0,0.0
+Video,"Youtube: ""Raspberry Pi Gpio Tutorial""",4.0,4.0,4.0,4.0,4.0,0.0
+Video,"Youtube: ""Raspberry Pi Tcp Networking Tutorial""",3.0,3.0,3.0,3.0,3.0,0.0
+Website,Acm,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Acm Code Of Ethics,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Adeept Manual Found On Manualslib.Com,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Adeept Picar Pro Documentation (Adeept.Com),4.0,4.0,4.0,4.0,4.0,0.0
+Website,Adeept.Com,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Advancing Technology For Humanity,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Bleak Documentation,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Bleak Github Issues - Connection Problems,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Bleak Python Ble Library Documentation (Bleak.Readthedocs.Io),5.0,5.0,5.0,5.0,5.0,0.0
+Website,Bluetooth.Com - Ble Gatt Characteristics,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Cornell Universoty,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Docs.Python.Org - Asyncio Documentation,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Fellow,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Gcu Library,1.0,1.0,1.0,1.0,1.0,0.0
+Website,Github,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Github: Multi-Robot Coordination Projects,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Google,3.25,3.5,4.0,4.0,2.0,0.75
+Website,Google Search,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Gpiozero Documentation (Gpiozero.Readthedocs.Io),5.0,5.0,5.0,5.0,5.0,0.0
+Website,Https://Biblehub.Com/Interlinear/Acts/9.Htm,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Https://Bleak.Readthedocs.Io/En/Latest/,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Https://Connect.Raspberrypi.Com/Devices,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Https://Digitalcommons.Liberty.Edu/Cgi/Viewcontent.Cgi?Article=2584&Context=Honors,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Https://Github.Com/Petoicamp/Opencat-Quadruped-Robot/Releases,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Https://Www.Acm.Org/Code-Of-Ethics,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Https://Www.Everythingrf.Com/Community/What-Is-16-Qam-Modulation,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Https://Www.Manualslib.Com/Manual/3410653/Makeblock-Mbot-Mega.Html,2.0,2.0,2.0,2.0,2.0,0.0
+Website,Https://Www.Tandfonline.Com/Doi/Full/10.1080/14703297.2021.1892503,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Ieee,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Ieee Explore,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Ieee.Org,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Mdpi,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Online Ethics Center,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Pdf,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Petoi Bittle Api Documentation (Docs.Petoi.Com/Apis/Serial-Protocol),5.0,5.0,5.0,5.0,5.0,0.0
+Website,Petoi Docs,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Public Forum On Adeept Website,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Pubmed Central,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Python Asyncio Documentation - Event Loops,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Python Bytes Module Documentation,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Python Socket Programming Documentation (Docs.Python.Org),5.0,5.0,5.0,5.0,5.0,0.0
+Website,Python Threading Documentation (Docs.Python.Org/3/Library/Threading.Html),5.0,5.0,5.0,5.0,5.0,0.0
+Website,Python Time Module Documentation,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Questionpro,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Random Nerd Tutorials,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Raspberry Pi Documentation - Networking,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Raspberry Pi Forums,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Real Python - Async Io In Python Tutorial,4.0,4.0,4.0,4.0,4.0,0.0
+Website,"Real Python: ""Socket Programming In Python""",4.0,4.0,4.0,4.0,4.0,0.0
+Website,Research Paper Repository,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Santa Clara Markkula Center,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Stack Overflow,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Taylorwessing,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Thepihut,4.0,4.0,4.0,4.0,4.0,0.0
+Website,U.S. Department Of Commerse,3.0,3.0,3.0,3.0,3.0,0.0
+Website,University Systems Of Georgia,2.0,2.0,2.0,2.0,2.0,0.0
+Website,Verywellmind Website,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Video,3.0,3.0,3.0,3.0,3.0,0.0
+Website,Website,1.0,1.0,1.0,1.0,1.0,0.0
+Website,"Website ""Medium""",3.0,3.0,3.0,3.0,3.0,0.0
+Website,Wikipedia,5.0,5.0,5.0,5.0,5.0,0.0
+Website,Xiaorgeek.Net,3.5,3.5,3.0,4.0,3.0,0.5

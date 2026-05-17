@@ -1,0 +1,32 @@
+Category,Category Details,Mean,Median,Mode,Max,Min,Consistency
+AI,ChatGPT,4.0,5.0,5.0,5.0,2.0,1.0
+AI,Claude,4.473684210526316,5.0,5.0,5.0,3.0,0.53
+Company,Github,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Pdf,4.0,4.0,4.0,4.0,4.0,0.0
+Company,Technical Specifications,5.0,5.0,5.0,5.0,5.0,0.0
+Company,Video,3.0,3.0,3.0,3.0,3.0,0.0
+Company,Website,3.8,4.0,5.0,5.0,2.0,1.2
+Company,Youtube Video,4.0,4.0,4.0,4.0,4.0,0.0
+Documentation,Stack Overflow,3.0,3.0,3.0,3.0,3.0,0.0
+Documentation,Website,4.0,4.0,4.0,4.0,4.0,0.0
+Forum,Github Issues,5.0,5.0,5.0,5.0,5.0,0.0
+Forum,Raspberry Pi,1.0,1.0,1.0,1.0,1.0,0.0
+Forum,Raspbery Pi,2.0,2.0,2.0,2.0,2.0,0.0
+Forum,Reddit,1.5,1.5,1.0,2.0,1.0,0.5
+Other,Software,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Alex,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Andru,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Chloe & Susana,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Christian,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,John & Vincent,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Justin,5.0,5.0,5.0,5.0,5.0,0.0
+Peer,Miles,4.0,4.0,4.0,4.0,4.0,0.0
+Peer,Nolan,5.0,5.0,5.0,5.0,5.0,0.0
+Provided Instructions,Github,3.0,3.0,3.0,3.0,3.0,0.0
+Provided Instructions,Repository,4.0,4.0,4.0,4.0,4.0,0.0
+Provided Instructions,Website,2.8,3.0,3.0,4.0,2.0,0.2
+Video,Website,4.0,4.0,4.0,4.0,4.0,0.0
+Video,Youtube,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Pdf,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Research Paper Repository,4.0,4.0,4.0,4.0,4.0,0.0
+Website,Website,1.0,1.0,1.0,1.0,1.0,0.0
